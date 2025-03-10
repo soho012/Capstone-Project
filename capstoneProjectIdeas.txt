@@ -1,0 +1,9 @@
+Idea 1: E-Commerce Store for local business 
+Build a fully functioning e-commerce store for a local business. The store should be able to showcase all of their products and be have a fully functioning checkout section that allows the business to collect payment from customer. There will be additional pages with marketing content and a contact us page.
+This will also include a customer support chatbot that might use AI or might be more basic.
+
+Idea 2: Movie Recommender <-I think i'd like to work on this the most but is it too simple?
+Build a website that collects 3-5 movies from the user that they have previously watched that the user enjoyed. Based on the movies they input, the website spits out 1 movie recommendation with the ratings, description, lenth and other information about the movie.
+
+Idea 3: Virtual Pantry
+Build a virtual pantry where user can input all of the existing items in their virtual pantry to keep track of them, to know what hey have available to eat/cook with, what they need to buy, etc. The user will be able to manually input all of the items that they bought during their grocery run along with other details such as the category of food, expriration date, etc and have an idea of wha thy have and what they need to buywithout having to physically look into their pantry.
