@@ -1,0 +1,219 @@
+/* styles/globals.css */
+
+/* Reset-ish */
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Roboto", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.4;
+    padding: 2rem 1rem;
+  }
+  
+  .AppShell {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  /* Header */
+  .AppHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .AppTitle {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .AppSubtitle {
+    font-size: 0.8rem;
+    color: #6b6b6b;
+  }
+  
+  /* Card base */
+  .Card {
+    background-color: #111;
+    border: 1px solid #222;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
+  }
+  
+  /* Input section */
+  .InputLabel {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+  
+  .InputRow {
+    display: flex;
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+  
+  .TextInput {
+    flex: 1;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.9rem;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 0.5rem;
+    color: #fff;
+    outline: none;
+  }
+  
+  .TextInput:focus {
+    border-color: #666;
+  }
+  
+  .AddBtn {
+    background-color: #fff;
+    color: #000;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.6rem 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.15s;
+    white-space: nowrap;
+  }
+  
+  .AddBtn:disabled {
+    background-color: #444;
+    color: #777;
+    cursor: not-allowed;
+  }
+  
+  /* Picked movie chips */
+  .PickedList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  
+  .Chip {
+    background-color: #1f1f1f;
+    border: 1px solid #333;
+    border-radius: 999px;
+    padding: 0.4rem 0.75rem;
+    font-size: 0.8rem;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .ChipRemoveBtn {
+    background: none;
+    border: none;
+    color: #777;
+    cursor: pointer;
+    font-size: 0.8rem;
+    line-height: 1;
+    padding: 0;
+  }
+  
+  .ChipRemoveBtn:hover {
+    color: #fff;
+  }
+  
+  /* Get Recommendation button */
+  .MainActionBtn {
+    margin-top: 1rem;
+    width: 100%;
+    border-radius: 0.6rem;
+    border: none;
+    padding: 0.8rem 1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  
+  .MainActionBtn:not(:disabled) {
+    background-color: #fff;
+    color: #000;
+  }
+  
+  .MainActionBtn:disabled {
+    background-color: #2a2a2a;
+    color: #666;
+    cursor: not-allowed;
+  }
+  
+  /* Recommendation card */
+  .RecMetaLabel {
+    font-size: 0.7rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+  }
+  
+  .RecTitle {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 0.5rem;
+  }
+  
+  .RecOverview {
+    font-size: 0.9rem;
+    color: #cfcfcf;
+    line-height: 1.45;
+  }
+  
+  .RecDetailsRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    color: #9a9a9a;
+    margin-top: 0.75rem;
+  }
+  
+  .SubActionBtn {
+    margin-top: 1rem;
+    width: 100%;
+    background-color: #fff;
+    color: #000;
+    border-radius: 0.6rem;
+    border: none;
+    padding: 0.8rem 1rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  
+  /* Debug box (dev-only) */
+  .DebugBox {
+    background-color: #0d0d0d;
+    border: 1px solid #1d1d1d;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    font-size: 0.7rem;
+    color: #8d8d8d;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
